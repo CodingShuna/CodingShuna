@@ -13,6 +13,7 @@
   <img src="https://komarev.com/ghpvc/?username=CodingShuna&style=flat-square&color=7aa2f7&label=Profile+views" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/CodingShuna?style=flat-square&color=bb9af7&label=Followers" alt="Followers" />
   <img src="https://img.shields.io/badge/Discord-@CodingShuna-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord: @CodingShuna" />
+  <a href="https://codingshuna.github.io"><img src="https://img.shields.io/badge/Notes-codingshuna.github.io-7aa2f7?style=flat-square&logo=obsidian&logoColor=white" alt="Notes" /></a>
 </p>
 
 ---
@@ -24,6 +25,7 @@
 - Currently porting it to a **Samsung Galaxy A51** to get it running on my phone
 - Linux only - **CachyOS** / **Arch Server** / **Ubuntu Server**
 - Side projects: web apps and tools; anything that comes to my mind
+- Homelab docs & learning log: **[codingshuna.github.io](https://codingshuna.github.io)**
 - Reach me on **Discord: @CodingShuna**
 
 ---
