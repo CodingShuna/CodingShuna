@@ -41,24 +41,10 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Statistiken
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=CodingShuna&theme=tokyonight&hide_border=true&locale=de&date_format=j.n.%5BY%5D" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="./metrics/general.svg" alt="GitHub Metrics" />
-</p>
-
-<p align="center">
-  <img src="./metrics/languages.svg" alt="Top Languages" />
-</p>
-
-### 🍵 Auf meinem Gitea
-
-<p align="center">
-  <img src="./metrics/gitea.svg" alt="Gitea Stats" />
+  <img src="./metrics/stats.svg" alt="Coding-Statistiken (GitHub + Gitea)" />
 </p>
 
 <p align="center">
