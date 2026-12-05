@@ -17,18 +17,18 @@
 
 ---
 
-### 🧑‍💻 About me
+### About me
 
 - Mostly focused on **cybersecurity analysis**
 - Writing **my own Linux distro**
 - Currently porting it to a **Samsung Galaxy A51** to get it running on my phone
-- Linux only — **Arch** / **CachyOS**
-- Side projects: web apps, tools and small games with **TypeScript** and **Three.js**
+- Linux only - **CachyOS** / **Arch Server** / **Ubuntu Server**
+- Side projects: web apps and tools; anything that comes to my mind
 - Reach me on **Discord: @CodingShuna**
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -42,7 +42,7 @@
 
 ---
 
-### 📊 Stats
+### Stats
 
 <p align="center">
   <img src="./metrics/stats.svg" alt="Coding stats (GitHub + Gitea)" />
