@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Hey,%20I'm%20Shuna%20👋&fontSize=38&fontColor=c0caf5&animation=fadeIn&fontAlignY=36" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Hey,%20I'm%20Roland%20👋&fontSize=38&fontColor=c0caf5&animation=fadeIn&fontAlignY=36" alt="Header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/CodingShuna">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=Cybersecurity+Analysis;Building+my+own+Linux+distro;Porting+Linux+to+my+phone+%F0%9F%93%B1;Arch+%2F+CachyOS+%E2%80%94+Linux+only" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=560&lines=Cybersecurity+Analysis;Linux+Specialist;Networking+%26+Infrastructure;Backend+Developer;Junior+QA+Tester" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,12 +19,12 @@
 
 ### 🧑‍💻 About me
 
-- 🔐 Mostly focused on **cybersecurity analysis**
-- 🐧 Writing **my own Linux distro**
-- 📱 Currently porting it to a **Samsung Galaxy A51** to get it running on my phone
-- 🖥️ Linux only — **Arch** / **CachyOS**
-- 🎮 Side projects: web apps, tools and small games with **TypeScript** and **Three.js**
-- 💬 Reach me on **Discord: @CodingShuna**
+- Mostly focused on **cybersecurity analysis**
+- Writing **my own Linux distro**
+- Currently porting it to a **Samsung Galaxy A51** to get it running on my phone
+- Linux only — **Arch** / **CachyOS**
+- Side projects: web apps, tools and small games with **TypeScript** and **Three.js**
+- Reach me on **Discord: @CodingShuna**
 
 ---
 
