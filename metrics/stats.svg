@@ -4,9 +4,9 @@
 <text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">58</text>
 <text x="28" y="104" font-size="12" fill="#a9b1d6">Repos</text>
 <text x="28" y="121" font-size="11" fill="#565f89">GitHub 28 · Gitea 31</text>
-<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">930</text>
+<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">931</text>
 <text x="214" y="104" font-size="12" fill="#a9b1d6">Contributions (12 mo.)</text>
-<text x="214" y="121" font-size="11" fill="#565f89">GitHub 576 · Gitea 354</text>
+<text x="214" y="121" font-size="11" fill="#565f89">GitHub 577 · Gitea 354</text>
 <text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">20 days</text>
 <text x="400" y="104" font-size="12" fill="#a9b1d6">Current streak</text>
 <text x="400" y="121" font-size="11" fill="#565f89">Longest: 20 days</text>
@@ -142,7 +142,7 @@
 <rect x="226" y="249" width="11" height="11" rx="2" fill="#24283b"><title>Mar 10, 2026: 0</title></rect>
 <rect x="226" y="263" width="11" height="11" rx="2" fill="#24283b"><title>Mar 11, 2026: 0</title></rect>
 <rect x="226" y="277" width="11" height="11" rx="2" fill="#24283b"><title>Mar 12, 2026: 0</title></rect>
-<rect x="226" y="291" width="11" height="11" rx="2" fill="#3d59a1"><title>Mar 13, 2026: 32</title></rect>
+<rect x="226" y="291" width="11" height="11" rx="2" fill="#2f3f6b"><title>Mar 13, 2026: 32</title></rect>
 <rect x="226" y="305" width="11" height="11" rx="2" fill="#24283b"><title>Mar 14, 2026: 0</title></rect>
 <rect x="226" y="319" width="11" height="11" rx="2" fill="#24283b"><title>Mar 15, 2026: 0</title></rect>
 <rect x="240" y="235" width="11" height="11" rx="2" fill="#24283b"><title>Mar 16, 2026: 0</title></rect>
@@ -400,7 +400,7 @@
 <rect x="716" y="319" width="11" height="11" rx="2" fill="#24283b"><title>Nov 15, 2026: 0</title></rect>
 <rect x="730" y="235" width="11" height="11" rx="2" fill="#2f3f6b"><title>Nov 16, 2026: 18</title></rect>
 <rect x="730" y="249" width="11" height="11" rx="2" fill="#2f3f6b"><title>Nov 17, 2026: 2</title></rect>
-<rect x="730" y="263" width="11" height="11" rx="2" fill="#3d59a1"><title>Nov 18, 2026: 32</title></rect>
+<rect x="730" y="263" width="11" height="11" rx="2" fill="#2f3f6b"><title>Nov 18, 2026: 32</title></rect>
 <rect x="730" y="277" width="11" height="11" rx="2" fill="#5a7ecf"><title>Nov 19, 2026: 89</title></rect>
 <rect x="730" y="291" width="11" height="11" rx="2" fill="#2f3f6b"><title>Nov 20, 2026: 31</title></rect>
 <rect x="730" y="305" width="11" height="11" rx="2" fill="#2f3f6b"><title>Nov 21, 2026: 8</title></rect>
@@ -417,7 +417,7 @@
 <rect x="758" y="263" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 02, 2026: 3</title></rect>
 <rect x="758" y="277" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 03, 2026: 21</title></rect>
 <rect x="758" y="291" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 04, 2026: 16</title></rect>
-<rect x="758" y="305" width="11" height="11" rx="2" fill="#7aa2f7"><title>Dec 05, 2026: 96</title></rect>
+<rect x="758" y="305" width="11" height="11" rx="2" fill="#7aa2f7"><title>Dec 05, 2026: 97</title></rect>
 <text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Dec 05, 2026</text>
-<!-- data:8f7a443d63499b20 -->
+<!-- data:65519ecc0996c4f9 -->
 </svg>
