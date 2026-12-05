@@ -1,0 +1,12 @@
+[Unit]
+Description=Gitea-Statistikkarte fürs GitHub-Profil aktualisieren
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I %h/.local/bin/gitea-card.py
+Nice=10
+
+[Install]
+WantedBy=default.target

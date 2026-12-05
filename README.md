@@ -55,6 +55,12 @@
   <img src="./metrics/languages.svg" alt="Top Languages" />
 </p>
 
+### 🍵 Auf meinem Gitea
+
+<p align="center">
+  <img src="./metrics/gitea.svg" alt="Gitea Stats" />
+</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodingShuna/CodingShuna/output/github-snake-dark.svg" />
