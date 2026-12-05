@@ -68,7 +68,7 @@ def gitea(cfg, path, params=None):
 
 
 def wait_for_gitea(cfg):
-    """Network may not be up right after boot – wait a few minutes."""
+    """Network may not be up right after boot - wait a few minutes."""
     deadline = time.time() + int(cfg["CARD_WAIT_SECONDS"])
     while True:
         try:
@@ -76,7 +76,7 @@ def wait_for_gitea(cfg):
             return
         except (urllib.error.URLError, OSError) as e:
             if time.time() > deadline:
-                sys.exit(f"Gitea not reachable ({e}) – giving up.")
+                sys.exit(f"Gitea not reachable ({e}) - giving up.")
             time.sleep(15)
 
 
@@ -318,7 +318,7 @@ def upload(cfg, svg, digest):
         sha = info["sha"]
         old = base64.b64decode(info.get("content", "")).decode(errors="ignore")
         if f"data:{digest}" in old:
-            print("No changes – nothing uploaded.")
+            print("No changes - nothing uploaded.")
             return
     body = {
         "message": "Update stats card",
