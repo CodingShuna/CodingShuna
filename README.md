@@ -25,6 +25,7 @@
 - Currently porting it to a **Samsung Galaxy A51** to get it running on my phone
 - Linux only - **CachyOS** / **Arch Server** / **Ubuntu Server**
 - Side projects: web apps and tools; anything that comes to my mind
+- Most of my repos are still private – some of them will go public soon
 - Homelab docs & learning log: **[codingshuna.github.io](https://codingshuna.github.io)**
 - Reach me on **Discord: @CodingShuna**
 
