@@ -4,9 +4,9 @@
 <text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">57</text>
 <text x="28" y="104" font-size="12" fill="#a9b1d6">Repos</text>
 <text x="28" y="121" font-size="11" fill="#565f89">GitHub 27 · Gitea 31</text>
-<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">359</text>
+<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">360</text>
 <text x="214" y="104" font-size="12" fill="#a9b1d6">Contributions (12 mo.)</text>
-<text x="214" y="121" font-size="11" fill="#565f89">GitHub 9 · Gitea 350</text>
+<text x="214" y="121" font-size="11" fill="#565f89">GitHub 10 · Gitea 350</text>
 <text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">20 days</text>
 <text x="400" y="104" font-size="12" fill="#a9b1d6">Current streak</text>
 <text x="400" y="121" font-size="11" fill="#565f89">Longest: 20 days</text>
@@ -417,7 +417,7 @@
 <rect x="758" y="263" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 02, 2026: 3</title></rect>
 <rect x="758" y="277" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 03, 2026: 21</title></rect>
 <rect x="758" y="291" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 04, 2026: 16</title></rect>
-<rect x="758" y="305" width="11" height="11" rx="2" fill="#5a7ecf"><title>Dec 05, 2026: 52</title></rect>
+<rect x="758" y="305" width="11" height="11" rx="2" fill="#5a7ecf"><title>Dec 05, 2026: 53</title></rect>
 <text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Dec 05, 2026</text>
-<!-- data:5143f295da2cc48f -->
+<!-- data:6eb76481006e83d0 -->
 </svg>
