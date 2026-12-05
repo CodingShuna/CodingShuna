@@ -53,8 +53,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/snake-dark.svg" />
-    <img src="./metrics/snake-light.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodingShuna/CodingShuna/main/metrics/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/CodingShuna/CodingShuna/main/metrics/snake-light.svg" alt="Contribution snake" />
   </picture>
 </p>
 
