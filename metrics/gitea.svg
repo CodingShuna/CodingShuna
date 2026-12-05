@@ -2,37 +2,37 @@
 <rect width="800" height="345" rx="10" fill="#1a1b27"/>
 <text x="28" y="42" font-size="20" font-weight="700" fill="#7aa2f7">Gitea</text>
 <text x="90" y="42" font-size="14" fill="#a9b1d6">@shuna · selbst gehostet</text>
-<text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">2</text>
+<text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">31</text>
 <text x="28" y="104" font-size="12" fill="#a9b1d6">Repos</text>
 <text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">0</text>
 <text x="214" y="104" font-size="12" fill="#a9b1d6">Sterne</text>
 <text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">0</text>
 <text x="400" y="104" font-size="12" fill="#a9b1d6">Forks</text>
-<text x="586" y="84" font-size="24" font-weight="700" fill="#c0caf5">19</text>
+<text x="586" y="84" font-size="24" font-weight="700" fill="#c0caf5">350</text>
 <text x="586" y="104" font-size="12" fill="#a9b1d6">Beiträge (12 Mon.)</text>
 <clipPath id="bar"><rect x="28" y="128" width="744" height="10" rx="5"/></clipPath>
 <rect x="28" y="128" width="744" height="10" rx="5" fill="#24283b"/>
-<rect clip-path="url(#bar)" x="28.00" y="128" width="523.95" height="10" fill="#3178c6"/>
-<rect clip-path="url(#bar)" x="551.45" y="128" width="131.31" height="10" fill="#f1e05a"/>
-<rect clip-path="url(#bar)" x="682.26" y="128" width="51.80" height="10" fill="#c6538c"/>
-<rect clip-path="url(#bar)" x="733.56" y="128" width="27.98" height="10" fill="#663399"/>
-<rect clip-path="url(#bar)" x="761.04" y="128" width="9.21" height="10" fill="#3572A5"/>
-<rect clip-path="url(#bar)" x="769.76" y="128" width="1.72" height="10" fill="#5c8a9e"/>
-<rect clip-path="url(#bar)" x="770.98" y="128" width="1.52" height="10" fill="#565f89"/>
-<circle cx="33" cy="158" r="5" fill="#3178c6"/>
-<text x="44" y="162" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">70.4%</tspan></text>
-<circle cx="219" cy="158" r="5" fill="#f1e05a"/>
-<text x="230" y="162" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">17.6%</tspan></text>
-<circle cx="405" cy="158" r="5" fill="#c6538c"/>
-<text x="416" y="162" font-size="12" fill="#c0caf5">SCSS <tspan fill="#a9b1d6">6.9%</tspan></text>
-<circle cx="591" cy="158" r="5" fill="#663399"/>
-<text x="602" y="162" font-size="12" fill="#c0caf5">CSS <tspan fill="#a9b1d6">3.7%</tspan></text>
-<circle cx="33" cy="178" r="5" fill="#3572A5"/>
-<text x="44" y="182" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">1.2%</tspan></text>
-<circle cx="219" cy="178" r="5" fill="#5c8a9e"/>
-<text x="230" y="182" font-size="12" fill="#c0caf5">Dockerfile <tspan fill="#a9b1d6">0.2%</tspan></text>
+<rect clip-path="url(#bar)" x="28.00" y="128" width="602.57" height="10" fill="#f1e05a"/>
+<rect clip-path="url(#bar)" x="630.07" y="128" width="52.65" height="10" fill="#3178c6"/>
+<rect clip-path="url(#bar)" x="682.21" y="128" width="49.01" height="10" fill="#663399"/>
+<rect clip-path="url(#bar)" x="730.72" y="128" width="10.11" height="10" fill="#3572A5"/>
+<rect clip-path="url(#bar)" x="740.33" y="128" width="9.16" height="10" fill="#bb9af7"/>
+<rect clip-path="url(#bar)" x="748.99" y="128" width="8.05" height="10" fill="#89e051"/>
+<rect clip-path="url(#bar)" x="756.53" y="128" width="15.97" height="10" fill="#565f89"/>
+<circle cx="33" cy="158" r="5" fill="#f1e05a"/>
+<text x="44" y="162" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">80.9%</tspan></text>
+<circle cx="219" cy="158" r="5" fill="#3178c6"/>
+<text x="230" y="162" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">7.0%</tspan></text>
+<circle cx="405" cy="158" r="5" fill="#663399"/>
+<text x="416" y="162" font-size="12" fill="#c0caf5">CSS <tspan fill="#a9b1d6">6.5%</tspan></text>
+<circle cx="591" cy="158" r="5" fill="#3572A5"/>
+<text x="602" y="162" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">1.3%</tspan></text>
+<circle cx="33" cy="178" r="5" fill="#bb9af7"/>
+<text x="44" y="182" font-size="12" fill="#c0caf5">QML <tspan fill="#a9b1d6">1.2%</tspan></text>
+<circle cx="219" cy="178" r="5" fill="#89e051"/>
+<text x="230" y="182" font-size="12" fill="#c0caf5">Shell <tspan fill="#a9b1d6">1.0%</tspan></text>
 <circle cx="405" cy="178" r="5" fill="#565f89"/>
-<text x="416" y="182" font-size="12" fill="#c0caf5">Andere <tspan fill="#a9b1d6">0.1%</tspan></text>
+<text x="416" y="182" font-size="12" fill="#c0caf5">Andere <tspan fill="#a9b1d6">2.1%</tspan></text>
 <rect x="30" y="218" width="11" height="11" rx="2" fill="#24283b"><title>01.12.2025: 0</title></rect>
 <text x="30" y="212" font-size="10" fill="#a9b1d6">Dez</text>
 <rect x="30" y="232" width="11" height="11" rx="2" fill="#24283b"><title>02.12.2025: 0</title></rect>
@@ -358,7 +358,7 @@
 <rect x="646" y="260" width="11" height="11" rx="2" fill="#24283b"><title>08.10.2026: 0</title></rect>
 <rect x="646" y="274" width="11" height="11" rx="2" fill="#24283b"><title>09.10.2026: 0</title></rect>
 <rect x="646" y="288" width="11" height="11" rx="2" fill="#24283b"><title>10.10.2026: 0</title></rect>
-<rect x="646" y="302" width="11" height="11" rx="2" fill="#7aa2f7"><title>11.10.2026: 14</title></rect>
+<rect x="646" y="302" width="11" height="11" rx="2" fill="#2f3f6b"><title>11.10.2026: 14</title></rect>
 <rect x="660" y="218" width="11" height="11" rx="2" fill="#2f3f6b"><title>12.10.2026: 3</title></rect>
 <rect x="660" y="232" width="11" height="11" rx="2" fill="#2f3f6b"><title>13.10.2026: 1</title></rect>
 <rect x="660" y="246" width="11" height="11" rx="2" fill="#24283b"><title>14.10.2026: 0</title></rect>
@@ -395,26 +395,26 @@
 <rect x="716" y="274" width="11" height="11" rx="2" fill="#24283b"><title>13.11.2026: 0</title></rect>
 <rect x="716" y="288" width="11" height="11" rx="2" fill="#24283b"><title>14.11.2026: 0</title></rect>
 <rect x="716" y="302" width="11" height="11" rx="2" fill="#24283b"><title>15.11.2026: 0</title></rect>
-<rect x="730" y="218" width="11" height="11" rx="2" fill="#24283b"><title>16.11.2026: 0</title></rect>
-<rect x="730" y="232" width="11" height="11" rx="2" fill="#24283b"><title>17.11.2026: 0</title></rect>
-<rect x="730" y="246" width="11" height="11" rx="2" fill="#24283b"><title>18.11.2026: 0</title></rect>
-<rect x="730" y="260" width="11" height="11" rx="2" fill="#2f3f6b"><title>19.11.2026: 1</title></rect>
-<rect x="730" y="274" width="11" height="11" rx="2" fill="#24283b"><title>20.11.2026: 0</title></rect>
-<rect x="730" y="288" width="11" height="11" rx="2" fill="#24283b"><title>21.11.2026: 0</title></rect>
-<rect x="730" y="302" width="11" height="11" rx="2" fill="#24283b"><title>22.11.2026: 0</title></rect>
-<rect x="744" y="218" width="11" height="11" rx="2" fill="#24283b"><title>23.11.2026: 0</title></rect>
-<rect x="744" y="232" width="11" height="11" rx="2" fill="#24283b"><title>24.11.2026: 0</title></rect>
-<rect x="744" y="246" width="11" height="11" rx="2" fill="#24283b"><title>25.11.2026: 0</title></rect>
-<rect x="744" y="260" width="11" height="11" rx="2" fill="#24283b"><title>26.11.2026: 0</title></rect>
-<rect x="744" y="274" width="11" height="11" rx="2" fill="#24283b"><title>27.11.2026: 0</title></rect>
-<rect x="744" y="288" width="11" height="11" rx="2" fill="#24283b"><title>28.11.2026: 0</title></rect>
-<rect x="744" y="302" width="11" height="11" rx="2" fill="#24283b"><title>29.11.2026: 0</title></rect>
-<rect x="758" y="218" width="11" height="11" rx="2" fill="#24283b"><title>30.11.2026: 0</title></rect>
-<rect x="758" y="232" width="11" height="11" rx="2" fill="#24283b"><title>01.12.2026: 0</title></rect>
-<rect x="758" y="246" width="11" height="11" rx="2" fill="#24283b"><title>02.12.2026: 0</title></rect>
-<rect x="758" y="260" width="11" height="11" rx="2" fill="#24283b"><title>03.12.2026: 0</title></rect>
-<rect x="758" y="274" width="11" height="11" rx="2" fill="#24283b"><title>04.12.2026: 0</title></rect>
-<rect x="758" y="288" width="11" height="11" rx="2" fill="#24283b"><title>05.12.2026: 0</title></rect>
+<rect x="730" y="218" width="11" height="11" rx="2" fill="#2f3f6b"><title>16.11.2026: 18</title></rect>
+<rect x="730" y="232" width="11" height="11" rx="2" fill="#2f3f6b"><title>17.11.2026: 2</title></rect>
+<rect x="730" y="246" width="11" height="11" rx="2" fill="#3d59a1"><title>18.11.2026: 32</title></rect>
+<rect x="730" y="260" width="11" height="11" rx="2" fill="#7aa2f7"><title>19.11.2026: 67</title></rect>
+<rect x="730" y="274" width="11" height="11" rx="2" fill="#3d59a1"><title>20.11.2026: 31</title></rect>
+<rect x="730" y="288" width="11" height="11" rx="2" fill="#2f3f6b"><title>21.11.2026: 8</title></rect>
+<rect x="730" y="302" width="11" height="11" rx="2" fill="#2f3f6b"><title>22.11.2026: 10</title></rect>
+<rect x="744" y="218" width="11" height="11" rx="2" fill="#2f3f6b"><title>23.11.2026: 4</title></rect>
+<rect x="744" y="232" width="11" height="11" rx="2" fill="#2f3f6b"><title>24.11.2026: 4</title></rect>
+<rect x="744" y="246" width="11" height="11" rx="2" fill="#2f3f6b"><title>25.11.2026: 8</title></rect>
+<rect x="744" y="260" width="11" height="11" rx="2" fill="#2f3f6b"><title>26.11.2026: 17</title></rect>
+<rect x="744" y="274" width="11" height="11" rx="2" fill="#2f3f6b"><title>27.11.2026: 13</title></rect>
+<rect x="744" y="288" width="11" height="11" rx="2" fill="#2f3f6b"><title>28.11.2026: 11</title></rect>
+<rect x="744" y="302" width="11" height="11" rx="2" fill="#2f3f6b"><title>29.11.2026: 17</title></rect>
+<rect x="758" y="218" width="11" height="11" rx="2" fill="#2f3f6b"><title>30.11.2026: 3</title></rect>
+<rect x="758" y="232" width="11" height="11" rx="2" fill="#2f3f6b"><title>01.12.2026: 4</title></rect>
+<rect x="758" y="246" width="11" height="11" rx="2" fill="#2f3f6b"><title>02.12.2026: 3</title></rect>
+<rect x="758" y="260" width="11" height="11" rx="2" fill="#2f3f6b"><title>03.12.2026: 21</title></rect>
+<rect x="758" y="274" width="11" height="11" rx="2" fill="#2f3f6b"><title>04.12.2026: 16</title></rect>
+<rect x="758" y="288" width="11" height="11" rx="2" fill="#3d59a1"><title>05.12.2026: 43</title></rect>
 <text x="772" y="335" font-size="10" fill="#565f89" text-anchor="end">aktualisiert 05.12.2026</text>
-<!-- data:ab40bc0dd51a0dc4 -->
+<!-- data:61c6b1e007cb570c -->
 </svg>
