@@ -91,7 +91,13 @@ def collect(cfg):
             break
         repos += batch
         page += 1
-    repos = [r for r in repos if r["owner"]["login"].lower() == user.lower() and not r.get("fork")]
+    owners = {user.lower()}
+    if cfg.get("GITEA_TOKEN"):
+        try:
+            owners |= {o["username"].lower() for o in gitea(cfg, "/user/orgs", {"limit": 50})}
+        except urllib.error.HTTPError:
+            pass
+    repos = [r for r in repos if r["owner"]["login"].lower() in owners and not r.get("fork")]
 
     ignore = {l.strip().lower() for l in cfg["CARD_IGNORE_LANGS"].split(",") if l.strip()}
     langs = {}
