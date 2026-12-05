@@ -2,7 +2,7 @@ name: Snake
 
 on:
   schedule:
-    - cron: "0 3 * * *" # täglich um 03:00 UTC
+    - cron: "0 3 * * *" # daily at 03:00 UTC
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Snake generieren
+      - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -23,7 +23,7 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#7aa2f7
 
-      - name: In Branch "output" pushen
+      - name: Push to "output" branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

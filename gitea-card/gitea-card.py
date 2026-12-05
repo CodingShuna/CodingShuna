@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Erzeugt eine gemeinsame Statistik-Karte (SVG) aus GitHub + Gitea und lädt sie ins GitHub-Profil-Repo.
+"""Builds one combined stats card (SVG) from GitHub + Gitea and uploads it to the GitHub profile repo.
 
-Läuft lokal; Gitea muss nur von diesem PC aus erreichbar sein.
-Konfiguration: ~/.config/gitea-card/config.env (siehe config.env.example)
-Aufruf: gitea-card.py [--dry-run AUSGABE.svg]
+Runs locally; Gitea only needs to be reachable from this machine.
+Config: ~/.config/gitea-card/config.env (see config.env.example)
+Usage: gitea-card.py [--dry-run OUTPUT.svg]
 """
 import base64
 import datetime as dt
@@ -46,7 +46,7 @@ def load_config():
     cfg.update({k: v for k, v in os.environ.items() if k.startswith(("GITEA_", "GITHUB_", "CARD_"))})
     for key in ("GITEA_URL", "GITEA_USER"):
         if not cfg.get(key):
-            sys.exit(f"Fehlt in {CONFIG_PATH}: {key}")
+            sys.exit(f"Missing in {CONFIG_PATH}: {key}")
     cfg["GITEA_URL"] = cfg["GITEA_URL"].rstrip("/")
     cfg.setdefault("GITHUB_REPO", "CodingShuna/CodingShuna")
     cfg.setdefault("CARD_PATH", "metrics/stats.svg")
@@ -68,7 +68,7 @@ def gitea(cfg, path, params=None):
 
 
 def wait_for_gitea(cfg):
-    """Nach dem Booten ist das Netz evtl. noch nicht da – ein paar Minuten warten."""
+    """Network may not be up right after boot – wait a few minutes."""
     deadline = time.time() + int(cfg["CARD_WAIT_SECONDS"])
     while True:
         try:
@@ -76,7 +76,7 @@ def wait_for_gitea(cfg):
             return
         except (urllib.error.URLError, OSError) as e:
             if time.time() > deadline:
-                sys.exit(f"Gitea nicht erreichbar ({e}) – breche ab.")
+                sys.exit(f"Gitea not reachable ({e}) – giving up.")
             time.sleep(15)
 
 
@@ -135,7 +135,7 @@ def gh_graphql(cfg, query, cursor=None):
         args += ["-f", f"cursor={cursor}"]
     res = gh_api(args, cfg.get("GITHUB_TOKEN"))
     if res.returncode != 0:
-        sys.exit(f"GitHub-Abfrage fehlgeschlagen: {res.stderr or res.stdout}")
+        sys.exit(f"GitHub query failed: {res.stderr or res.stdout}")
     return json.loads(res.stdout)["data"]["viewer"]
 
 
@@ -160,7 +160,7 @@ def collect(cfg):
     gt_repos, gt_days = collect_gitea(cfg)
     gh_user, gh_repos, gh_days = collect_github(cfg)
 
-    # Repos mit gleichem Namen auf beiden Plattformen nur einmal zählen
+    # Count repos with the same name on both platforms only once
     merged = {}
     for r in gh_repos + gt_repos:
         key = r["name"].lower()
@@ -199,7 +199,7 @@ def collect(cfg):
 def streaks(days, today):
     cur, d = 0, today
     if not days.get(d.isoformat()):
-        d -= dt.timedelta(days=1)  # heute noch nichts gemacht bricht den Streak nicht
+        d -= dt.timedelta(days=1)  # no activity yet today does not break the streak
     while days.get(d.isoformat()):
         cur += 1
         d -= dt.timedelta(days=1)
@@ -220,20 +220,20 @@ def render(data, today=None):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
         'font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">',
         f'<rect width="{W}" height="{H}" rx="10" fill="{BG}"/>',
-        f'<text x="{PAD}" y="42"><tspan font-size="20" font-weight="700" fill="{ACCENT}">Coding-Statistiken</tspan>'
-        f'<tspan dx="12" font-size="14" fill="{MUTED}">GitHub + Gitea · inkl. privater Repos</tspan></text>',
+        f'<text x="{PAD}" y="42"><tspan font-size="20" font-weight="700" fill="{ACCENT}">Coding Stats</tspan>'
+        f'<tspan dx="12" font-size="14" fill="{MUTED}">GitHub + Gitea · incl. private repos</tspan></text>',
     ]
 
-    # Kennzahlen
+    # Key figures
     since = (today - dt.timedelta(days=364)).isoformat()
     def year(src):
         return sum(v for k, v in src.items() if k >= since)
     cur, best = streaks(data["days"], today)
     stats = [
         ("Repos", data["repos"], f"GitHub {data['repos_gh']} · Gitea {data['repos_gt']}"),
-        ("Beiträge (12 Mon.)", year(data["days"]), f"GitHub {year(data['days_gh'])} · Gitea {year(data['days_gt'])}"),
-        ("Aktueller Streak", f"{cur} {'Tag' if cur == 1 else 'Tage'}", f"Rekord: {best} {'Tag' if best == 1 else 'Tage'}"),
-        ("Sterne", data["stars"], "über alle Repos"),
+        ("Contributions (12 mo.)", year(data["days"]), f"GitHub {year(data['days_gh'])} · Gitea {year(data['days_gt'])}"),
+        ("Current streak", f"{cur} {'day' if cur == 1 else 'days'}", f"Longest: {best} {'day' if best == 1 else 'days'}"),
+        ("Stars", data["stars"], "across all repos"),
     ]
     col = (W - 2 * PAD) / len(stats)
     for i, (label, val, sub) in enumerate(stats):
@@ -242,12 +242,12 @@ def render(data, today=None):
         out.append(f'<text x="{x:.0f}" y="104" font-size="12" fill="{MUTED}">{escape(label)}</text>')
         out.append(f'<text x="{x:.0f}" y="121" font-size="11" fill="#565f89">{escape(sub)}</text>')
 
-    # Sprachen-Balken
+    # Language bar
     total = sum(data["langs"].values())
     top = sorted(data["langs"].items(), key=lambda kv: -kv[1])[:6]
     rest = total - sum(v for _, v in top)
     if rest > 0:
-        top.append(("Andere", rest))
+        top.append(("Other", rest))
     bar_w, y = W - 2 * PAD, 145
     out.append(f'<clipPath id="bar"><rect x="{PAD}" y="{y}" width="{bar_w}" height="10" rx="5"/></clipPath>')
     out.append(f'<rect x="{PAD}" y="{y}" width="{bar_w}" height="10" rx="5" fill="{HEAT[0]}"/>')
@@ -256,7 +256,7 @@ def render(data, today=None):
     for name, size in top:
         if name in LANG_COLORS:
             c = LANG_COLORS[name]
-        elif name == "Andere":
+        elif name == "Other":
             c = "#565f89"
         else:
             c = FALLBACK[fb % len(FALLBACK)]
@@ -273,9 +273,9 @@ def render(data, today=None):
         out.append(f'<text x="{lx + 16:.0f}" y="{ly}" font-size="12" fill="{FG}">{escape(name)} '
                    f'<tspan fill="{MUTED}">{pct:.1f}%</tspan></text>')
     if not top:
-        out.append(f'<text x="{PAD}" y="179" font-size="12" fill="{MUTED}">Keine Sprachdaten</text>')
+        out.append(f'<text x="{PAD}" y="179" font-size="12" fill="{MUTED}">No language data</text>')
 
-    # Heatmap: 53 Wochen, Spalten beginnen montags
+    # Heatmap: 53 weeks, columns start on Monday
     cell, gap = 11, 3
     grid_w = 53 * (cell + gap) - gap
     gx, gy = (W - grid_w) / 2, 235
@@ -290,14 +290,14 @@ def render(data, today=None):
             n = data["days"].get(day.isoformat(), 0)
             lvl = 0 if n == 0 or peak == 0 else min(4, 1 + int(3 * n / peak))
             out.append(f'<rect x="{gx + w * (cell + gap):.0f}" y="{gy + d * (cell + gap)}" width="{cell}" '
-                       f'height="{cell}" rx="2" fill="{HEAT[lvl]}"><title>{day:%d.%m.%Y}: {n}</title></rect>')
+                       f'height="{cell}" rx="2" fill="{HEAT[lvl]}"><title>{day:%b %d, %Y}: {n}</title></rect>')
             if d == 0 and day.month != last_month and w < 51:
                 last_month = day.month
-                mon = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"][day.month - 1]
+                mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][day.month - 1]
                 out.append(f'<text x="{gx + w * (cell + gap):.0f}" y="{gy - 6}" font-size="10" fill="{MUTED}">{mon}</text>')
 
     out.append(f'<text x="{W - PAD}" y="{H - 10}" font-size="10" fill="#565f89" text-anchor="end">'
-               f'aktualisiert {today:%d.%m.%Y}</text>')
+               f'updated {today:%b %d, %Y}</text>')
     out.append("</svg>")
     return "\n".join(out) + "\n"
 
@@ -318,31 +318,31 @@ def upload(cfg, svg, digest):
         sha = info["sha"]
         old = base64.b64decode(info.get("content", "")).decode(errors="ignore")
         if f"data:{digest}" in old:
-            print("Keine Änderungen – nichts hochgeladen.")
+            print("No changes – nothing uploaded.")
             return
     body = {
-        "message": "Statistik-Karte aktualisiert",
+        "message": "Update stats card",
         "content": base64.b64encode(svg.encode()).decode(),
     }
     if sha:
         body["sha"] = sha
     res = gh_api(["-X", "PUT", f"repos/{repo}/contents/{path}", "--input", "-"], token, json.dumps(body))
     if res.returncode != 0:
-        sys.exit(f"Upload fehlgeschlagen: {res.stderr or res.stdout}")
-    print(f"Hochgeladen: {repo}/{path}")
+        sys.exit(f"Upload failed: {res.stderr or res.stdout}")
+    print(f"Uploaded: {repo}/{path}")
 
 
 def main():
     cfg = load_config()
     wait_for_gitea(cfg)
     data = collect(cfg)
-    # Hash nur über die Daten, damit das Datum allein keinen Commit auslöst
+    # Hash only the data, so the date alone never triggers a commit
     digest = hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()[:16]
     svg = render(data).replace("</svg>", f"<!-- data:{digest} -->\n</svg>")
     if len(sys.argv) == 3 and sys.argv[1] == "--dry-run":
         with open(sys.argv[2], "w") as f:
             f.write(svg)
-        print(f"Geschrieben: {sys.argv[2]}")
+        print(f"Written: {sys.argv[2]}")
         return
     upload(cfg, svg, digest)
 
