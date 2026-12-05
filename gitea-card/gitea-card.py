@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds one combined stats card (SVG) from GitHub + Gitea and uploads it to the GitHub profile repo.
+"""Builds one combined stats card + contribution snake (SVG) from GitHub + Gitea and uploads it to the GitHub profile repo.
 
 Runs locally; Gitea only needs to be reachable from this machine.
 Config: ~/.config/gitea-card/config.env (see config.env.example)
@@ -12,6 +12,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -309,8 +310,8 @@ def gh_api(args, token=None, stdin=None):
     return subprocess.run(["gh", "api", *args], input=stdin, capture_output=True, text=True, env=env)
 
 
-def upload(cfg, svg, digest):
-    repo, path, token = cfg["GITHUB_REPO"], cfg["CARD_PATH"], cfg.get("GITHUB_TOKEN")
+def upload(cfg, path, svg, digest, message):
+    repo, token = cfg["GITHUB_REPO"], cfg.get("GITHUB_TOKEN")
     cur = gh_api([f"repos/{repo}/contents/{path}"], token)
     sha = None
     if cur.returncode == 0:
@@ -318,12 +319,9 @@ def upload(cfg, svg, digest):
         sha = info["sha"]
         old = base64.b64decode(info.get("content", "")).decode(errors="ignore")
         if f"data:{digest}" in old:
-            print("No changes - nothing uploaded.")
+            print(f"No changes - {path} not uploaded.")
             return
-    body = {
-        "message": "Update stats card",
-        "content": base64.b64encode(svg.encode()).decode(),
-    }
+    body = {"message": message, "content": base64.b64encode(svg.encode()).decode()}
     if sha:
         body["sha"] = sha
     res = gh_api(["-X", "PUT", f"repos/{repo}/contents/{path}", "--input", "-"], token, json.dumps(body))
@@ -332,19 +330,77 @@ def upload(cfg, svg, digest):
     print(f"Uploaded: {repo}/{path}")
 
 
+# Snake colors: empty cell first, then the four activity levels
+SNAKE_OUTPUTS = {
+    "snake-dark.svg": "color_dots=#1f2335,#2f3f6b,#3d59a1,#5a7ecf,#7aa2f7&color_snake=#bb9af7&color_dot_border=#00000000",
+    "snake-light.svg": "color_dots=#ebedf0,#c6d4f5,#93abe6,#5a7ecf,#3d59a1&color_snake=#9d7cd8&color_dot_border=#1b1f230a",
+}
+
+
+def snake_cells(days, today):
+    """GitHub-style grid: 53 week columns, rows Sunday..Saturday, levels by quartiles."""
+    start = today - dt.timedelta(days=364)
+    start -= dt.timedelta(days=(start.weekday() + 1) % 7)  # back to Sunday
+    window = [start + dt.timedelta(days=i) for i in range((today - start).days + 1)]
+    counts = sorted(days.get(d.isoformat(), 0) for d in window if days.get(d.isoformat(), 0) > 0)
+    q = [counts[int(len(counts) * f)] for f in (0.25, 0.5, 0.75)] if counts else [0, 0, 0]
+    cells = []
+    for i, d in enumerate(window):
+        n = days.get(d.isoformat(), 0)
+        level = 0 if n == 0 else 1 + sum(n > t for t in q)
+        cells.append({"x": i // 7, "y": (d.weekday() + 1) % 7, "date": d.isoformat(), "count": n, "level": level})
+    return cells
+
+
+def render_snakes(cells):
+    """Runs the locally bundled snk renderer; returns {filename: svg} or {} if unavailable."""
+    bundle = os.path.expanduser("~/.local/share/gitea-card/snake.mjs")
+    if not os.path.exists(bundle):
+        print("Snake renderer not installed (run install.sh) - skipping snake.")
+        return {}
+    with tempfile.TemporaryDirectory() as tmp:
+        cells_file = os.path.join(tmp, "cells.json")
+        with open(cells_file, "w") as f:
+            json.dump(cells, f)
+        outs = [f"{os.path.join(tmp, name)}?{opts}" for name, opts in SNAKE_OUTPUTS.items()]
+        res = subprocess.run(["node", bundle, cells_file, *outs], capture_output=True, text=True, timeout=300)
+        if res.returncode != 0:
+            print(f"Snake rendering failed: {res.stderr.strip()[-500:]}")
+            return {}
+        result = {}
+        for name in SNAKE_OUTPUTS:
+            with open(os.path.join(tmp, name)) as f:
+                result[name] = f.read()
+        return result
+
+
 def main():
     cfg = load_config()
     wait_for_gitea(cfg)
     data = collect(cfg)
+    today = dt.date.today()
     # Hash only the data, so the date alone never triggers a commit
     digest = hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()[:16]
-    svg = render(data).replace("</svg>", f"<!-- data:{digest} -->\n</svg>")
+    files = {cfg["CARD_PATH"]: render(data, today).replace("</svg>", f"<!-- data:{digest} -->\n</svg>")}
+
+    cells = snake_cells(data["days"], today)
+    snake_digest = hashlib.sha256(json.dumps(cells).encode()).hexdigest()[:16]
+    snake_dir = os.path.dirname(cfg["CARD_PATH"])
+    for name, svg in render_snakes(cells).items():
+        files[os.path.join(snake_dir, name)] = svg.replace("</svg>", f"<!-- data:{snake_digest} -->\n</svg>")
+
     if len(sys.argv) == 3 and sys.argv[1] == "--dry-run":
-        with open(sys.argv[2], "w") as f:
-            f.write(svg)
-        print(f"Written: {sys.argv[2]}")
+        os.makedirs(sys.argv[2], exist_ok=True)
+        for path, svg in files.items():
+            out = os.path.join(sys.argv[2], os.path.basename(path))
+            with open(out, "w") as f:
+                f.write(svg)
+            print(f"Written: {out}")
         return
-    upload(cfg, svg, digest)
+    for path, svg in files.items():
+        is_snake = "snake" in os.path.basename(path)
+        upload(cfg, path, svg, snake_digest if is_snake else digest,
+               "Update contribution snake" if is_snake else "Update stats card")
 
 
 if __name__ == "__main__":
