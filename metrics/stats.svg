@@ -4,9 +4,9 @@
 <text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">61</text>
 <text x="28" y="104" font-size="12" fill="#a9b1d6">Repos</text>
 <text x="28" y="121" font-size="11" fill="#565f89">GitHub 31 · Gitea 31</text>
-<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">1405</text>
+<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">1466</text>
 <text x="214" y="104" font-size="12" fill="#a9b1d6">Contributions (12 mo.)</text>
-<text x="214" y="121" font-size="11" fill="#565f89">GitHub 953 · Gitea 452</text>
+<text x="214" y="121" font-size="11" fill="#565f89">GitHub 1001 · Gitea 465</text>
 <text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">23 days</text>
 <text x="400" y="104" font-size="12" fill="#a9b1d6">Current streak</text>
 <text x="400" y="121" font-size="11" fill="#565f89">Longest: 23 days</text>
@@ -15,27 +15,27 @@
 <text x="586" y="121" font-size="11" fill="#565f89">across all repos</text>
 <clipPath id="bar"><rect x="28" y="145" width="744" height="10" rx="5"/></clipPath>
 <rect x="28" y="145" width="744" height="10" rx="5" fill="#24283b"/>
-<rect clip-path="url(#bar)" x="28.00" y="145" width="277.85" height="10" fill="#3178c6"/>
-<rect clip-path="url(#bar)" x="305.35" y="145" width="165.56" height="10" fill="#e34c26"/>
-<rect clip-path="url(#bar)" x="470.42" y="145" width="84.52" height="10" fill="#f1e05a"/>
-<rect clip-path="url(#bar)" x="554.43" y="145" width="49.17" height="10" fill="#663399"/>
-<rect clip-path="url(#bar)" x="603.10" y="145" width="41.85" height="10" fill="#bb9af7"/>
-<rect clip-path="url(#bar)" x="644.45" y="145" width="38.63" height="10" fill="#3572A5"/>
-<rect clip-path="url(#bar)" x="682.58" y="145" width="89.92" height="10" fill="#565f89"/>
+<rect clip-path="url(#bar)" x="28.00" y="145" width="273.58" height="10" fill="#3178c6"/>
+<rect clip-path="url(#bar)" x="301.08" y="145" width="163.63" height="10" fill="#e34c26"/>
+<rect clip-path="url(#bar)" x="464.21" y="145" width="85.36" height="10" fill="#f1e05a"/>
+<rect clip-path="url(#bar)" x="549.06" y="145" width="49.19" height="10" fill="#663399"/>
+<rect clip-path="url(#bar)" x="597.75" y="145" width="41.21" height="10" fill="#bb9af7"/>
+<rect clip-path="url(#bar)" x="638.46" y="145" width="41.20" height="10" fill="#3572A5"/>
+<rect clip-path="url(#bar)" x="679.16" y="145" width="93.34" height="10" fill="#565f89"/>
 <circle cx="33" cy="175" r="5" fill="#3178c6"/>
-<text x="44" y="179" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">37.3%</tspan></text>
+<text x="44" y="179" font-size="12" fill="#c0caf5">TypeScript <tspan fill="#a9b1d6">36.7%</tspan></text>
 <circle cx="219" cy="175" r="5" fill="#e34c26"/>
-<text x="230" y="179" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">22.2%</tspan></text>
+<text x="230" y="179" font-size="12" fill="#c0caf5">HTML <tspan fill="#a9b1d6">21.9%</tspan></text>
 <circle cx="405" cy="175" r="5" fill="#f1e05a"/>
-<text x="416" y="179" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">11.3%</tspan></text>
+<text x="416" y="179" font-size="12" fill="#c0caf5">JavaScript <tspan fill="#a9b1d6">11.4%</tspan></text>
 <circle cx="591" cy="175" r="5" fill="#663399"/>
 <text x="602" y="179" font-size="12" fill="#c0caf5">CSS <tspan fill="#a9b1d6">6.5%</tspan></text>
 <circle cx="33" cy="195" r="5" fill="#bb9af7"/>
-<text x="44" y="199" font-size="12" fill="#c0caf5">TeX <tspan fill="#a9b1d6">5.6%</tspan></text>
+<text x="44" y="199" font-size="12" fill="#c0caf5">TeX <tspan fill="#a9b1d6">5.5%</tspan></text>
 <circle cx="219" cy="195" r="5" fill="#3572A5"/>
-<text x="230" y="199" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">5.1%</tspan></text>
+<text x="230" y="199" font-size="12" fill="#c0caf5">Python <tspan fill="#a9b1d6">5.5%</tspan></text>
 <circle cx="405" cy="195" r="5" fill="#565f89"/>
-<text x="416" y="199" font-size="12" fill="#c0caf5">Other <tspan fill="#a9b1d6">12.0%</tspan></text>
+<text x="416" y="199" font-size="12" fill="#c0caf5">Other <tspan fill="#a9b1d6">12.5%</tspan></text>
 <rect x="30" y="235" width="11" height="11" rx="2" fill="#24283b"><title>Dec 08, 2025: 0</title></rect>
 <text x="30" y="229" font-size="10" fill="#a9b1d6">Dec</text>
 <rect x="30" y="249" width="11" height="11" rx="2" fill="#24283b"><title>Dec 09, 2025: 0</title></rect>
@@ -413,7 +413,8 @@
 <rect x="744" y="305" width="11" height="11" rx="2" fill="#7aa2f7"><title>Dec 05, 2026: 180</title></rect>
 <rect x="744" y="319" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 06, 2026: 48</title></rect>
 <rect x="758" y="235" width="11" height="11" rx="2" fill="#3d59a1"><title>Dec 07, 2026: 90</title></rect>
-<rect x="758" y="249" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 08, 2026: 35</title></rect>
-<text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Dec 08, 2026</text>
-<!-- data:f54ef177a02e8896 -->
+<rect x="758" y="249" width="11" height="11" rx="2" fill="#3d59a1"><title>Dec 08, 2026: 96</title></rect>
+<rect x="758" y="263" width="11" height="11" rx="2" fill="#24283b"><title>Dec 09, 2026: 0</title></rect>
+<text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Dec 09, 2026</text>
+<!-- data:7fd7d68d203aaa63 -->
 </svg>
