@@ -4,10 +4,10 @@
 <text x="28" y="84" font-size="24" font-weight="700" fill="#c0caf5">62</text>
 <text x="28" y="104" font-size="12" fill="#a9b1d6">Repos</text>
 <text x="28" y="121" font-size="11" fill="#565f89">GitHub 32 · Gitea 31</text>
-<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">1799</text>
+<text x="214" y="84" font-size="24" font-weight="700" fill="#c0caf5">1822</text>
 <text x="214" y="104" font-size="12" fill="#a9b1d6">Contributions (12 mo.)</text>
-<text x="214" y="121" font-size="11" fill="#565f89">GitHub 1083 · Gitea 716</text>
-<text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">9 days</text>
+<text x="214" y="121" font-size="11" fill="#565f89">GitHub 1086 · Gitea 736</text>
+<text x="400" y="84" font-size="24" font-weight="700" fill="#c0caf5">12 days</text>
 <text x="400" y="104" font-size="12" fill="#a9b1d6">Current streak</text>
 <text x="400" y="121" font-size="11" fill="#565f89">Longest: 29 days</text>
 <text x="586" y="84" font-size="24" font-weight="700" fill="#c0caf5">0</text>
@@ -415,7 +415,10 @@
 <rect x="744" y="319" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 27, 2026: 24</title></rect>
 <rect x="758" y="235" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 28, 2026: 11</title></rect>
 <rect x="758" y="249" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 29, 2026: 25</title></rect>
-<rect x="758" y="263" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 30, 2026: 14</title></rect>
-<text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Dec 30, 2026</text>
-<!-- data:4b7475b4b4e012f0 -->
+<rect x="758" y="263" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 30, 2026: 20</title></rect>
+<rect x="758" y="277" width="11" height="11" rx="2" fill="#2f3f6b"><title>Dec 31, 2026: 5</title></rect>
+<rect x="758" y="291" width="11" height="11" rx="2" fill="#2f3f6b"><title>Jan 01, 2027: 11</title></rect>
+<rect x="758" y="305" width="11" height="11" rx="2" fill="#2f3f6b"><title>Jan 02, 2027: 1</title></rect>
+<text x="772" y="352" font-size="10" fill="#565f89" text-anchor="end">updated Jan 02, 2027</text>
+<!-- data:7860bf499d3e57d8 -->
 </svg>
